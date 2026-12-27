@@ -5,7 +5,7 @@
 
 ## 1. Хто ми
 
-Застосунок **\[Chameleon Coffee LAB\]** (далі «застосунок») розробляє Данило Богданов, Україна (далі «розробник», «ми»). З питань щодо цієї політики пишіть на **bohdanov.danylo@gmail.com**.
+Застосунок **\[Chameleon Coffee LAB\]** (далі «застосунок») розробляє Данило Богданов, Україна (далі «розробник», «ми»). З питань щодо цієї політики пишіть на **bohdanov.danyl@gmail.com**.
 
 Застосунок працює із сімейством кавових пристроїв Chameleon Coffee Tech: обладнанням для контролю якості, ростерами, вагами, дозаторами та іншими приладами. Він підключається до них через Bluetooth, Wi-Fi та/або інші бездротові або дротові протоколи передачі даних, показує їхні дані, зберігає історію, оновлює прошивку пристроїв, тощо.
 
@@ -90,7 +90,7 @@ bohdanov.danyl@gmail.com
 
 ## 1. Who we are
 
-The app **\[Chameleon Coffee LAB\]** (the "app") is developed by Danylo Bohdanov, Ukraine (the "developer", "we"). For questions about this policy, write to **bohdanov.danylo@gmail.com**.
+The app **\[Chameleon Coffee LAB\]** (the "app") is developed by Danylo Bohdanov, Ukraine (the "developer", "we"). For questions about this policy, write to **bohdanov.danyl@gmail.com**.
 
 The app works with the Chameleon Coffee Tech family of coffee devices: quality-control instruments, roasters, scales, dosers and other equipment. It connects to them via Bluetooth, Wi-Fi and/or other wireless or wired data protocols, shows their data, stores history, updates device firmware, and so on.
 
